@@ -1,0 +1,50 @@
+{
+  "term": "Fall",
+  "year": "2005",
+  "level": [
+    "Graduate"
+  ],
+  "topics": [
+    [
+      "Engineering",
+      "Mechanical Engineering",
+      "Solid Mechanics"
+    ],
+    [
+      "Engineering",
+      "Materials Science and Engineering"
+    ]
+  ],
+  "legacy_uid": "9e0dc4d9-feed-fedc-0c1d-aeb33faed0ad",
+  "instructors": {
+    "content": [
+      "dcd03cfa-5805-baf9-812a-ac239fd538dd"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "7523b49b-b7a4-2614-053a-dbda9b982d37",
+    "website": "3-60-symmetry-structure-and-tensor-properties-of-materials-fall-2005"
+  },
+  "course_title": "Symmetry, Structure, and Tensor Properties of Materials",
+  "hide_download": true,
+  "course_description": "This course covers the derivation of symmetry theory; lattices, point groups, space groups, and their properties; use of symmetry in tensor representation of crystal properties, including anisotropy and representation surfaces; and applications to piezoelectricity and elasticity.\n",
+  "department_numbers": [
+    "3"
+  ],
+  "extra_course_numbers": "",
+  "primary_course_number": "3.60",
+  "course_image_thumbnail": {
+    "content": "3e7a559b-fc15-d97a-5807-875fed325835",
+    "website": "3-60-symmetry-structure-and-tensor-properties-of-materials-fall-2005"
+  },
+  "hide_download_original": true,
+  "learning_resource_types": [
+    "Lecture Videos",
+    "Problem Sets"
+  ],
+  "site_uid": "2c0ed91e-2416-4ca2-89f8-e4067497f117",
+  "site_short_id": "3.60-fall-2005",
+  "site_url_path": "courses/3-60-symmetry-structure-and-tensor-properties-of-materials-fall-2005",
+  "title": "Course Metadata"
+}
